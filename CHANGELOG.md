@@ -4,6 +4,10 @@ All notable changes to the "exercism" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## 0.2.3
+
+- Use `api.exercism.org` for the tracks list, so picking a track no longer fails with a 403
+
 ## 0.2.2
 
 - Fix references to unused settings
